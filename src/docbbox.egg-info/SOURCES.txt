@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/docbbox/__init__.py
+src/docbbox/__main__.py
+src/docbbox/mapper.py
+src/docbbox/pdf_map.py
+src/docbbox/soffice.py
+src/docbbox.egg-info/PKG-INFO
+src/docbbox.egg-info/SOURCES.txt
+src/docbbox.egg-info/dependency_links.txt
+src/docbbox.egg-info/entry_points.txt
+src/docbbox.egg-info/requires.txt
+src/docbbox.egg-info/top_level.txt

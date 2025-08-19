@@ -1,0 +1,38 @@
+Metadata-Version: 2.4
+Name: docbbox
+Version: 0.1.0
+Summary: Map DOCX document nodes (page, paragraph, run, table cell) to rendered PDF bounding boxes using soffice and PyMuPDF
+Author: Your Name
+License: MIT
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: python-docx>=1.1.0
+Requires-Dist: pymupdf>=1.24.0
+Requires-Dist: typer>=0.12.0
+
+docbbox
+
+Map DOCX document nodes (page, paragraph, run, table cell) to bounding boxes in the rendered PDF using soffice (LibreOffice) and PyMuPDF.
+
+Usage:
+
+```bash
+uv run docbbox map input.docx --out mapping.json
+```
+
+Requirements:
+- LibreOffice `soffice` installed and on PATH (or set `SOFFICE_PATH`)
+- Python 3.9+
+- `uv` recommended for dependency management
+
+Install deps:
+
+```bash
+uv sync
+```
+
+CLI help:
+
+```bash
+uv run docbbox --help
+```

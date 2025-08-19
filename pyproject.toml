@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docbbox"
+version = "0.1.0"
+description = "Map DOCX document nodes (page, paragraph, run, table cell) to rendered PDF bounding boxes using soffice and PyMuPDF"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  { name = "Your Name" }
+]
+dependencies = [
+  "python-docx>=1.1.0",
+  "pymupdf>=1.24.0",
+  "typer>=0.12.0",
+]
+
+[project.scripts]
+docbbox = "docbbox.__main__:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["docbbox*"]
+
+[tool.uv]
+dev-dependencies = []
+python-preference = "managed"
