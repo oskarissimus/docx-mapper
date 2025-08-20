@@ -1,0 +1,2 @@
+[console_scripts]
+docbbox = docbbox.__main__:main
